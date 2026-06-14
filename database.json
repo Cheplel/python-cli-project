@@ -1,0 +1,164 @@
+{
+    "users": [
+        {
+            "name": "Tasha Doe",
+            "email": "tasha.doe@gmail.com"
+        },
+        {
+            "name": "Ladasha Smith",
+            "email": "ladasha.smith@gmail.com"
+        },
+        {
+            "name": "Mike Johnson",
+            "email": "mike.johnson@gmail.com"
+        },
+        {
+            "name": "North Brown",
+            "email": "north.brown@gmail.com"
+        },
+        {
+            "name": "Levi Davis",
+            "email": "levi.davis@gmail.com"
+        }
+    ],
+    "projects": [
+        {
+            "title": "Project meeting providers",
+            "description": "This is the first project.",
+            "due_date": "2024-12-31",
+            "users": ["Tasha Doe"]
+        },
+        {
+            "title": "Buying materials Project",
+            "description": "This is the second project.",
+            "due_date": "2025-01-31",
+            "users": ["Ladasha Smith"]
+        },
+        {
+            "title": "Project installation of cameras",
+            "description": "This is the third project.",
+            "due_date": "2025-02-28",
+            "users": ["Mike Johnson"]
+        },
+        {
+            "title": "Project interior designing",
+            "description": "This is the fourth project.",
+            "due_date": "2025-03-31",
+            "users": ["North Brown"]
+        },
+        {
+            "title": "Project customer services training",
+            "description": "This is the fifth project.",
+            "due_date": "2025-04-30",
+            "users": ["Levi Davis"]
+        },
+        {
+            "title": "Project meeting clients",
+            "description": "This is the sixth project.",
+            "due_date": "2025-05-31",
+            "users": ["Tasha Doe"]
+        },
+        {
+            "title": "Project Event planning",
+            "description": "This is the seventh project.",
+            "due_date": "2025-06-30",
+            "users": ["Ladasha Smith"]
+        },
+        {
+            "title": "Project final",
+            "description": "This is the eighth project.",
+            "due_date": "2025-07-31",
+            "users": ["Mike Johnson"]
+        }
+    ],
+    "tasks": [
+        {
+            "title": "Task 1",
+            "status": "pending",
+            "assigned_to": "Tasha Doe",
+            "project": "Project meeting providers"
+        },
+        {
+            "title": "Task 2",
+            "status": "Completed",
+            "assigned_to": "Tasha Doe",
+            "project": "Project meeting clients"
+        },
+        {
+            "title": "Task 3",
+             "status": "pending",
+            "assigned_to": "Ladasha Smith",
+            "project": "Buying materials Project"
+            
+           
+        },
+        {
+            "title": "Task 4",
+            "status": "pending",
+            "assigned_to":"Ladasha Smith",
+            "project": "Project Event planning"
+            
+           
+        },
+        {
+            "title": "Task 5",
+            "status": "pending",
+            "assigned_to": "Mike Johnson",
+            "project": "Project installation of cameras"
+           
+            
+        },
+        {
+            "title": "Task 6",
+             "status": "Completed",
+             "assigned_to": "Mike Johnson",
+            "project": "Project final"
+            
+           
+        },
+        {
+            "title": "Task 7",
+             "status": "pending",
+             "assigned_to": "North Brown",
+            "project": "Project interior designing"
+            
+           
+        },
+        {
+            "title": "Task 8",
+            "status": "pending",
+            "assigned_to": "Levi Davis",
+            "project": "Project customer services training"
+        },
+        {
+            "title": "Task 9",
+            "status": "pending",
+            "assigned_to": "North Brown",
+            "project": "Project interior designing"
+        },
+        {
+            "title": "Task 10",
+            "status": "Completed",
+            "assigned_to": "Levi Davis",
+            "project": "Project customer services training"
+        },
+        {
+            "title": "Task 11",
+            "status": "Completed",
+            "assigned_to": "Tasha Doe",
+            "project": "Project meeting providers"
+        },
+        {
+            "title": "Task 12",
+            "status": "pending",
+            "assigned_to": "Ladasha Smith",
+            "project": "Project Event planning"
+        },
+        {
+            "title": "Task 13",
+            "status": "pending",
+            "assigned_to": "Mike Johnson",
+            "project": "Project installation of cameras"
+        }
+    ]
+}
